@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.6](https://github.com/dreamingdog0529/DisplayForge/compare/v0.2.5...v0.2.6) (2026-12-04)
+
+
+### Miscellaneous
+
+* **deps:** bump the github-actions group across 1 directory with 6 updates ([0e71604](https://github.com/dreamingdog0529/DisplayForge/commit/0e71604f3551e9913b3f9cf32103b13f6e91196f))
+* **deps:** bump the github-actions group with 9 updates ([#57](https://github.com/dreamingdog0529/DisplayForge/issues/57)) ([0586309](https://github.com/dreamingdog0529/DisplayForge/commit/05863095a6f73df3f1442d06e84815647e26f1ac))
+
 ## [0.2.5](https://github.com/dreamingdog0529/DisplayForge/compare/v0.2.4...v0.2.5) (2026-11-20)
 
 
